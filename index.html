@@ -13,7 +13,7 @@
         /* ==========================================================================
            Minimalistic, Modern & Fully Responsive Architecture for Koding Knights
            ========================================================================== */
-        
+
         :root {
             --brand-primary: #8beb73;
             --brand-primary-hover: #7cd965;
@@ -30,7 +30,8 @@
             scroll-padding-top: clamp(65px, 9vw, 85px);
         }
 
-        html, body {
+        html,
+        body {
             overflow-x: hidden !important;
             max-width: 100vw !important;
             width: 100%;
@@ -94,22 +95,85 @@
 
         /* Complete responsive flex grid system (standardizing lg breakpoints) */
         @media (min-width: 992px) {
-            .col-lg-1 { flex: 0 0 auto; width: 8.33333333% !important; }
-            .col-lg-2 { flex: 0 0 auto; width: 16.66666667% !important; }
-            .col-lg-3 { flex: 0 0 auto; width: 25% !important; }
-            .col-lg-4 { flex: 0 0 auto; width: 33.33333333% !important; }
-            .col-lg-5 { flex: 0 0 auto; width: 41.66666667% !important; }
-            .col-lg-6 { flex: 0 0 auto; width: 50% !important; }
-            .col-lg-7 { flex: 0 0 auto; width: 58.33333333% !important; }
-            .col-lg-8 { flex: 0 0 auto; width: 66.66666667% !important; }
-            .col-lg-9 { flex: 0 0 auto; width: 75% !important; }
-            .col-lg-10 { flex: 0 0 auto; width: 83.33333333% !important; }
-            .col-lg-11 { flex: 0 0 auto; width: 91.66666667% !important; }
-            .col-lg-12 { flex: 0 0 auto; width: 100% !important; }
-            .row-cols-lg-1 > * { flex: 0 0 auto; width: 100% !important; }
-            .row-cols-lg-2 > * { flex: 0 0 auto; width: 50% !important; }
-            .row-cols-lg-3 > * { flex: 0 0 auto; width: 33.33333333% !important; }
-            .row-cols-lg-4 > * { flex: 0 0 auto; width: 25% !important; }
+            .col-lg-1 {
+                flex: 0 0 auto;
+                width: 8.33333333% !important;
+            }
+
+            .col-lg-2 {
+                flex: 0 0 auto;
+                width: 16.66666667% !important;
+            }
+
+            .col-lg-3 {
+                flex: 0 0 auto;
+                width: 25% !important;
+            }
+
+            .col-lg-4 {
+                flex: 0 0 auto;
+                width: 33.33333333% !important;
+            }
+
+            .col-lg-5 {
+                flex: 0 0 auto;
+                width: 41.66666667% !important;
+            }
+
+            .col-lg-6 {
+                flex: 0 0 auto;
+                width: 50% !important;
+            }
+
+            .col-lg-7 {
+                flex: 0 0 auto;
+                width: 58.33333333% !important;
+            }
+
+            .col-lg-8 {
+                flex: 0 0 auto;
+                width: 66.66666667% !important;
+            }
+
+            .col-lg-9 {
+                flex: 0 0 auto;
+                width: 75% !important;
+            }
+
+            .col-lg-10 {
+                flex: 0 0 auto;
+                width: 83.33333333% !important;
+            }
+
+            .col-lg-11 {
+                flex: 0 0 auto;
+                width: 91.66666667% !important;
+            }
+
+            .col-lg-12 {
+                flex: 0 0 auto;
+                width: 100% !important;
+            }
+
+            .row-cols-lg-1>* {
+                flex: 0 0 auto;
+                width: 100% !important;
+            }
+
+            .row-cols-lg-2>* {
+                flex: 0 0 auto;
+                width: 50% !important;
+            }
+
+            .row-cols-lg-3>* {
+                flex: 0 0 auto;
+                width: 33.33333333% !important;
+            }
+
+            .row-cols-lg-4>* {
+                flex: 0 0 auto;
+                width: 25% !important;
+            }
         }
 
         /* Minimalistic, Proportionate Typography System (No Oversized Text) */
@@ -118,7 +182,8 @@
             color: #e2e8f0;
         }
 
-        h1, .hero-title {
+        h1,
+        .hero-title {
             font-family: 'Inter', -apple-system, sans-serif !important;
             font-size: clamp(2rem, 3.6vw, 3rem) !important;
             line-height: 1.18 !important;
@@ -160,7 +225,8 @@
             line-height: 1.4 !important;
         }
 
-        h6, .section-subtitle {
+        h6,
+        .section-subtitle {
             font-family: 'Inter', -apple-system, sans-serif !important;
             font-size: 0.82rem !important;
             font-weight: 700 !important;
@@ -181,7 +247,9 @@
             display: inline !important;
         }
 
-        p, .lead-text, .text-color-2 {
+        p,
+        .lead-text,
+        .text-color-2 {
             font-family: 'Inter', -apple-system, sans-serif;
             font-size: clamp(0.92rem, 1.1vw, 0.98rem) !important;
             line-height: 1.65 !important;
@@ -367,6 +435,7 @@
             .hero-illustration-mobile {
                 display: block !important;
             }
+
             .hero-visual-col {
                 display: none !important;
             }
@@ -376,6 +445,7 @@
             .hero-illustration-mobile {
                 display: none !important;
             }
+
             .hero-visual-col {
                 display: flex !important;
             }
@@ -620,7 +690,9 @@
                         </li>
                     </ul>
                     <div class="mb-xl-0 mb-3 d-flex w-max-content ps-xl-3">
-                        <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes." target="_blank" rel="noopener noreferrer" class="btn btn-accent accent d-flex flex-row gap-2 justify-content-center align-items-center py-2 px-3 header-wa-btn">
+                        <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes."
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn btn-accent accent d-flex flex-row gap-2 justify-content-center align-items-center py-2 px-3 header-wa-btn">
                             <i class="fa-brands fa-whatsapp fs-5"></i>
                             <span>WhatsApp Us</span>
                         </a>
@@ -640,19 +712,22 @@
                 <div class="row align-items-center hero-row g-4 g-lg-5">
                     <div class="col-12 col-lg-7 col-xl-7 hero-text-col">
                         <div class="d-flex flex-column gap-3 justify-content-center">
-                            <h1 class="hero-title">Empowering Young Coders with <span class="text-accent">Computer Science</span> Mastery</h1>
+                            <h1 class="hero-title">Empowering Young Coders with <span class="text-accent">Computer
+                                    Science</span> Mastery</h1>
                             <p class="hero-lead">
-                                Tuition classes for computer languages at all levels — Python, C#, Scratch, C, C++ and comprehensive computer science subjects for all school levels from prep to GCSE & A level. Patient, child-focused tutoring by Kirandeep in Pinner, UK.
+                                Tuition classes for computer languages at all levels — Python, C#, Scratch, C, C++ and
+                                comprehensive computer science subjects for all school levels from prep to GCSE & A
+                                level. Patient, child-focused tutoring by Kirandeep in Pinner, UK.
                             </p>
-                            
+
                             <!-- Hero illustration for mobile/tablet portrait viewports -->
                             <div class="hero-illustration-mobile text-center my-3">
                                 <img src="image/img1.png" class="img-fluid hero-img-sm" alt="Koding Knights">
                             </div>
 
                             <div class="w-max-content my-2">
-                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes." target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-accent-icon">
+                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes."
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-accent-icon">
                                     <span>Connect on WhatsApp</span>
                                     <div class="icon-box">
                                         <i class="fa-brands fa-whatsapp fs-5"></i>
@@ -684,7 +759,8 @@
                         </div>
                     </div>
                     <div class="col-12 col-lg-5 col-xl-5 hero-visual-col align-items-center justify-content-center">
-                        <img src="image/img1.png" class="img-fluid hero-illustration-img" alt="Computer Science Tuition">
+                        <img src="image/img1.png" class="img-fluid hero-illustration-img"
+                            alt="Computer Science Tuition">
                     </div>
                 </div>
             </div>
@@ -706,7 +782,9 @@
                                 <div class="blob"></div>
                                 <div class="card-content">
                                     <h4>Child-Focused & Patient</h4>
-                                    <p>Kirandeep works gently at each child's own level, providing an encouraging, calm environment where students feel safe to ask questions, experiment, and succeed.</p>
+                                    <p>Kirandeep works gently at each child's own level, providing an encouraging, calm
+                                        environment where students feel safe to ask questions, experiment, and succeed.
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -716,7 +794,9 @@
                                 <div class="blob"></div>
                                 <div class="card-content">
                                     <h4>GCSE & A-Level Excellence</h4>
-                                    <p>Targeted exam technique, thorough past paper preparation, and deep theory coverage help students achieve top scores, including Grade 9 in GCSE Computer Science.</p>
+                                    <p>Targeted exam technique, thorough past paper preparation, and deep theory
+                                        coverage help students achieve top scores, including Grade 9 in GCSE Computer
+                                        Science.</p>
                                 </div>
                             </div>
                         </div>
@@ -726,7 +806,8 @@
                                 <div class="blob"></div>
                                 <div class="card-content">
                                     <h4>All Levels: Scratch to C++</h4>
-                                    <p>Comprehensive curriculum spanning creative visual coding in Scratch for young learners through to industry languages like Python, C#, C, and C++.</p>
+                                    <p>Comprehensive curriculum spanning creative visual coding in Scratch for young
+                                        learners through to industry languages like Python, C#, C, and C++.</p>
                                 </div>
                             </div>
                         </div>
@@ -736,7 +817,9 @@
                                 <div class="blob"></div>
                                 <div class="card-content">
                                     <h4>100% 5-Star Reputation</h4>
-                                    <p>Rated 5.0 out of 5 by parents on Google. Families love the clear explanations, tailored support, and noticeable boost in their children's passion for coding.</p>
+                                    <p>Rated 5.0 out of 5 by parents on Google. Families love the clear explanations,
+                                        tailored support, and noticeable boost in their children's passion for coding.
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -749,8 +832,8 @@
                 <div class="row row-cols-1 row-cols-lg-2 g-4 g-lg-5 align-items-center">
                     <div class="col mb-3 scrollanimation animated fadeInLeft adr-7">
                         <div class="pe-lg-3">
-                            <img src="image/img2.png" class="img-fluid rounded-4 w-100" style="aspect-ratio: 6/7; object-fit: cover;"
-                                alt="Coding confidence process">
+                            <img src="image/img2.png" class="img-fluid rounded-4 w-100"
+                                style="aspect-ratio: 6/7; object-fit: cover;" alt="Coding confidence process">
                         </div>
                     </div>
                     <div class="col mb-3 scrollanimation animated fadeInRight adr-7">
@@ -759,7 +842,8 @@
                                 <h6 class="text-accent">How It Works?</h6>
                                 <h3>Your Path to Coding Confidence Starts Here</h3>
                                 <p>
-                                    Follow our structured learning process from initial assessment to mastering languages and securing top grades with expert guidance and hands-on practice.
+                                    Follow our structured learning process from initial assessment to mastering
+                                    languages and securing top grades with expert guidance and hands-on practice.
                                 </p>
                             </div>
                             <div class="d-flex flex-column gap-4 position-relative">
@@ -769,12 +853,14 @@
                                         <i class="rtmicon rtmicon-search"></i>
                                         <div class="position-absolute top-0 end-0 p-1 align-items-center text-center justify-content-center rounded-pill bg-text-color"
                                             style="width: 32px; height: 32px; margin-top: -12px; margin-right: -12px;">
-                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">01</h6>
+                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">
+                                                01</h6>
                                         </div>
                                     </div>
                                     <div class="d-flex flex-column text-sm-start text-center">
                                         <h5 class="mb-1">Initial Assessment & Level Matching</h5>
-                                        <p class="accent-color-4 mb-0">We assess your child's current level and school stage to tailor their learning path.</p>
+                                        <p class="accent-color-4 mb-0">We assess your child's current level and school
+                                            stage to tailor their learning path.</p>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-sm-row flex-column gap-3 gap-sm-4 align-items-sm-center">
@@ -782,12 +868,14 @@
                                         <i class="rtmicon rtmicon-post-comment"></i>
                                         <div class="position-absolute top-0 end-0 p-1 align-items-center text-center justify-content-center rounded-pill bg-text-color"
                                             style="width: 32px; height: 32px; margin-top: -12px; margin-right: -12px;">
-                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">02</h6>
+                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">
+                                                02</h6>
                                         </div>
                                     </div>
                                     <div class="d-flex flex-column text-sm-start text-center">
                                         <h5 class="mb-1">Interactive, Child-Focused Sessions</h5>
-                                        <p class="accent-color-4 mb-0">Engage in hands-on learning with patient explanations and active practice.</p>
+                                        <p class="accent-color-4 mb-0">Engage in hands-on learning with patient
+                                            explanations and active practice.</p>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-sm-row flex-column gap-3 gap-sm-4 align-items-sm-center">
@@ -795,12 +883,14 @@
                                         <i class="rtmicon rtmicon-folder-open"></i>
                                         <div class="position-absolute top-0 end-0 p-1 align-items-center text-center justify-content-center rounded-pill bg-text-color"
                                             style="width: 32px; height: 32px; margin-top: -12px; margin-right: -12px;">
-                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">03</h6>
+                                            <h6 class="accent-color-primary m-0" style="font-size: 0.8rem !important;">
+                                                03</h6>
                                         </div>
                                     </div>
                                     <div class="d-flex flex-column text-sm-start text-center">
                                         <h5 class="mb-1">Build Projects & Master Exams</h5>
-                                        <p class="accent-color-4 mb-0">Apply skills to real coding projects and master past papers with total confidence.</p>
+                                        <p class="accent-color-4 mb-0">Apply skills to real coding projects and master
+                                            past papers with total confidence.</p>
                                     </div>
                                 </div>
                             </div>
@@ -818,13 +908,16 @@
                     <h6 class="text-accent">What You’ll Learn?</h6>
                     <h3>Our Coding Classes & Computer Science</h3>
                     <p>
-                        Explore our computer science classes designed to equip students with in-demand programming skills from prep to GCSE and A level.
+                        Explore our computer science classes designed to equip students with in-demand programming
+                        skills from prep to GCSE and A level.
                     </p>
                 </div>
                 <div class="d-flex flex-column gap-4 w-100">
                     <div class="row g-4 align-items-center">
                         <div class="col-12 col-lg-5">
-                            <img src="image/img3.png" class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img" alt="Python Programming">
+                            <img src="image/img3.png"
+                                class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img"
+                                alt="Python Programming">
                         </div>
                         <div class="col-12 col-lg-7">
                             <div class="card-service">
@@ -839,11 +932,14 @@
                                     </div>
                                     <h4>Python Programming</h4>
                                     <p>
-                                        Learn Python from the ground up! This course covers core syntax, data structures, loops, functions, object-oriented concepts, and project-based problem solving. Perfect for school curriculum and building real-world software.
+                                        Learn Python from the ground up! This course covers core syntax, data
+                                        structures, loops, functions, object-oriented concepts, and project-based
+                                        problem solving. Perfect for school curriculum and building real-world software.
                                     </p>
                                 </div>
                                 <div class="w-max-content">
-                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20Python%20classes." target="_blank" rel="noopener noreferrer"
+                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20Python%20classes."
+                                        target="_blank" rel="noopener noreferrer"
                                         class="btn btn-accent-underline d-flex flex-row rounded-0 gap-2 px-0 py-2">
                                         <span>Learn More</span>
                                     </a>
@@ -853,7 +949,9 @@
                     </div>
                     <div class="row g-4 align-items-center">
                         <div class="col-12 col-lg-5">
-                            <img src="image/img4.png" class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img" alt="GCSE and A-Level Computer Science">
+                            <img src="image/img4.png"
+                                class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img"
+                                alt="GCSE and A-Level Computer Science">
                         </div>
                         <div class="col-12 col-lg-7">
                             <div class="card-service">
@@ -868,11 +966,14 @@
                                     </div>
                                     <h4>GCSE & A-Level Computer Science</h4>
                                     <p>
-                                        Targeted preparation for UK computer science exam boards. Lessons cover system architecture, computational logic, binary & hex, algorithms, pseudocode writing, database theory, and extensive past-paper walkthroughs to achieve Grade 9.
+                                        Targeted preparation for UK computer science exam boards. Lessons cover system
+                                        architecture, computational logic, binary & hex, algorithms, pseudocode writing,
+                                        database theory, and extensive past-paper walkthroughs to achieve Grade 9.
                                     </p>
                                 </div>
                                 <div class="w-max-content">
-                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20GCSE/A-Level%20Computer%20Science%20tuition." target="_blank" rel="noopener noreferrer"
+                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20GCSE/A-Level%20Computer%20Science%20tuition."
+                                        target="_blank" rel="noopener noreferrer"
                                         class="btn btn-accent-underline d-flex flex-row rounded-0 gap-2 px-0 py-2">
                                         <span>Learn More</span>
                                     </a>
@@ -882,7 +983,9 @@
                     </div>
                     <div class="row g-4 align-items-center">
                         <div class="col-12 col-lg-5">
-                            <img src="image/img5.png" class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img" alt="C#, C and C++ Programming">
+                            <img src="image/img5.png"
+                                class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img"
+                                alt="C#, C and C++ Programming">
                         </div>
                         <div class="col-12 col-lg-7">
                             <div class="card-service">
@@ -897,11 +1000,14 @@
                                     </div>
                                     <h4>C#, C & C++ Programming</h4>
                                     <p>
-                                        Master structured and object-oriented programming with C#, C, and C++. Learn strongly typed syntax, memory management, pointers, algorithm design, and foundation concepts for game development and advanced computer science.
+                                        Master structured and object-oriented programming with C#, C, and C++. Learn
+                                        strongly typed syntax, memory management, pointers, algorithm design, and
+                                        foundation concepts for game development and advanced computer science.
                                     </p>
                                 </div>
                                 <div class="w-max-content">
-                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20C/C%2B%2B/C%23%20classes." target="_blank" rel="noopener noreferrer"
+                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20C/C%2B%2B/C%23%20classes."
+                                        target="_blank" rel="noopener noreferrer"
                                         class="btn btn-accent-underline d-flex flex-row rounded-0 gap-2 px-0 py-2">
                                         <span>Learn More</span>
                                     </a>
@@ -911,7 +1017,9 @@
                     </div>
                     <div class="row g-4 align-items-center">
                         <div class="col-12 col-lg-5">
-                            <img src="image/img14.png" class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img" alt="Scratch and Creative Coding">
+                            <img src="image/img14.png"
+                                class="img-fluid rounded-4 h-100 object-fit-cover w-100 course-img"
+                                alt="Scratch and Creative Coding">
                         </div>
                         <div class="col-12 col-lg-7">
                             <div class="card-service">
@@ -926,11 +1034,15 @@
                                     </div>
                                     <h4>Scratch & Creative Coding</h4>
                                     <p>
-                                        The ideal launchpad into computing for young learners! Students build fun interactive animations, stories, and games with visual block coding while learning sequence, iteration, and computational thinking in an enjoyable atmosphere.
+                                        The ideal launchpad into computing for young learners! Students build fun
+                                        interactive animations, stories, and games with visual block coding while
+                                        learning sequence, iteration, and computational thinking in an enjoyable
+                                        atmosphere.
                                     </p>
                                 </div>
                                 <div class="w-max-content">
-                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20Scratch%20creative%20coding." target="_blank" rel="noopener noreferrer"
+                                    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20Scratch%20creative%20coding."
+                                        target="_blank" rel="noopener noreferrer"
                                         class="btn btn-accent-underline d-flex flex-row rounded-0 gap-2 px-0 py-2">
                                         <span>Learn More</span>
                                     </a>
@@ -942,7 +1054,8 @@
             </div>
         </div>
 
-        <div id="future-career" class="section bg-attach-cover py-5" style="background-image: url(image/bg_support.png);">
+        <div id="future-career" class="section bg-attach-cover py-5"
+            style="background-image: url(image/bg_support.png);">
             <!-- Section Career Support -> Future Skills -->
             <div class="r-container" style="padding-bottom: 2em;">
                 <div class="row g-4 align-items-center">
@@ -951,10 +1064,13 @@
                             <div class="d-flex flex-column gap-2">
                                 <h6 class="text-accent">Career & Future Skills</h6>
                                 <h3>Building Tomorrow's Tech Leaders</h3>
-                                <p>How learning computer science early with Koding Knights equips students for top university STEM degrees and high-impact technology careers.</p>
+                                <p>How learning computer science early with Koding Knights equips students for top
+                                    university STEM degrees and high-impact technology careers.</p>
                             </div>
                             <div class="w-max-content">
-                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener noreferrer" class="btn btn-white-outline d-flex flex-row gap-2 justify-content-center">
+                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20classes."
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-white-outline d-flex flex-row gap-2 justify-content-center">
                                     <span>Contact Kirandeep</span>
                                 </a>
                             </div>
@@ -968,7 +1084,9 @@
                                     <div class="blob"></div>
                                     <div class="card-content text-start">
                                         <h4>Strong STEM Foundation</h4>
-                                        <p>Early mastery of computational logic directly accelerates performance in Mathematics, Physics, and analytical sciences across all school subjects.</p>
+                                        <p>Early mastery of computational logic directly accelerates performance in
+                                            Mathematics, Physics, and analytical sciences across all school subjects.
+                                        </p>
                                     </div>
                                 </div>
                             </div>
@@ -978,7 +1096,8 @@
                                     <div class="blob"></div>
                                     <div class="card-content text-start">
                                         <h4>Top University Admissions</h4>
-                                        <p>Outstanding GCSE and A-Level Computer Science scores make university applications shine for competitive UK and Russell Group CS programs.</p>
+                                        <p>Outstanding GCSE and A-Level Computer Science scores make university
+                                            applications shine for competitive UK and Russell Group CS programs.</p>
                                     </div>
                                 </div>
                             </div>
@@ -988,7 +1107,8 @@
                                     <div class="blob"></div>
                                     <div class="card-content text-start">
                                         <h4>Software Engineering Mindset</h4>
-                                        <p>Students learn clean code practices, algorithmic thinking, modular design, and systematic debugging used daily by professional software engineers.</p>
+                                        <p>Students learn clean code practices, algorithmic thinking, modular design,
+                                            and systematic debugging used daily by professional software engineers.</p>
                                     </div>
                                 </div>
                             </div>
@@ -998,7 +1118,8 @@
                                     <div class="blob"></div>
                                     <div class="card-content text-start">
                                         <h4>Problem Solving & Resilience</h4>
-                                        <p>Coding trains children to deconstruct intricate problems into manageable steps, cultivating persistent, confident thinkers ready for any career.</p>
+                                        <p>Coding trains children to deconstruct intricate problems into manageable
+                                            steps, cultivating persistent, confident thinkers ready for any career.</p>
                                     </div>
                                 </div>
                             </div>
@@ -1023,8 +1144,7 @@
                     <div class="col">
                         <div class="card-service scrollanimation animated fadeInLeft adr-7">
                             <div class="d-flex flex-column gap-3">
-                                <div
-                                    class="d-flex flex-row p-1 border border-accent-2 rounded-pill w-max-content">
+                                <div class="d-flex flex-row p-1 border border-accent-2 rounded-pill w-max-content">
                                     <div class="px-3 py-1 bg-accent-color-3 accent-color-primary rounded-pill">
                                         <span class="small-text">In-Person</span>
                                     </div>
@@ -1040,7 +1160,9 @@
                                 </p>
                             </div>
                             <div class="pt-2">
-                                <a href="https://maps.google.com/?q=54+Lyndhurst+Gardens,+Pinner+HA5+3XG,+United+Kingdom" target="_blank" rel="noopener noreferrer" class="btn btn-accent d-inline-flex flex-row gap-2 align-items-center py-2 px-3 rounded-pill text-nowrap">
+                                <a href="https://maps.app.goo.gl/swAf93As7uyrQxB29" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-accent d-inline-flex flex-row gap-2 align-items-center py-2 px-3 rounded-pill text-nowrap">
                                     <i class="fa-solid fa-map-location-dot"></i>
                                     <span>View on Google Maps</span>
                                 </a>
@@ -1048,7 +1170,8 @@
                         </div>
                     </div>
                     <div class="col">
-                        <img src="image/img6.png" class="img-fluid rounded-4 w-100 location-img" alt="Location in Pinner">
+                        <img src="image/img6.png" class="img-fluid rounded-4 w-100 location-img"
+                            alt="Location in Pinner">
                     </div>
                 </div>
             </div>
@@ -1061,10 +1184,11 @@
                 <h6 class="text-accent">Success Stories</h6>
                 <h3>What Parents Say About Our Classes</h3>
                 <p>
-                    Discover how our tuition has empowered students to build confidence, master computer science, and achieve top grades.
+                    Discover how our tuition has empowered students to build confidence, master computer science, and
+                    achieve top grades.
                 </p>
             </div>
-            
+
             <div class="row row-cols-1 row-cols-md-2 g-4 w-100" id="reviewsGrid">
                 <!-- Review 1 (Initial) -->
                 <div class="col review-card-item">
@@ -1079,7 +1203,10 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kiran has been an excellent Computing tutor for our son. The lessons were clear, focused and tailored to the areas in which he needed support. She helped strengthen his understanding, confidence and exam technique, and he achieved a Grade 9 in GCSE Computer Science. We are very grateful and would highly recommend Kiran.</p>
+                                <p>Kiran has been an excellent Computing tutor for our son. The lessons were clear,
+                                    focused and tailored to the areas in which he needed support. She helped strengthen
+                                    his understanding, confidence and exam technique, and he achieved a Grade 9 in GCSE
+                                    Computer Science. We are very grateful and would highly recommend Kiran.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img8.png" class="img-fluid" alt="">
@@ -1108,7 +1235,9 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kirandeep really help my child in achieving high scores. Her teaching style is very child focused. She is very calm and works with child's level. She is the best computer science tutor, would definitely recommend her.</p>
+                                <p>Kirandeep really help my child in achieving high scores. Her teaching style is very
+                                    child focused. She is very calm and works with child's level. She is the best
+                                    computer science tutor, would definitely recommend her.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img9.png" class="img-fluid" alt="">
@@ -1137,7 +1266,10 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>We’re really happy with the progress our daughter has made since starting Python lessons with Kirandeep. She was a bit unsure at first, but Kiran has been incredibly patient, encouraging, and great at explaining things in a simple, structured way.</p>
+                                <p>We’re really happy with the progress our daughter has made since starting Python
+                                    lessons with Kirandeep. She was a bit unsure at first, but Kiran has been incredibly
+                                    patient, encouraging, and great at explaining things in a simple, structured way.
+                                </p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img10.png" class="img-fluid" alt="">
@@ -1166,7 +1298,10 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kiran is a great and very talented computer science teacher. Kiran is passionate, adaptable, and dedicated to student success, fostering a supportive and engaging learning environment. My son started feeling confident and enjoying coding and I highly recommend Kiran to a child.</p>
+                                <p>Kiran is a great and very talented computer science teacher. Kiran is passionate,
+                                    adaptable, and dedicated to student success, fostering a supportive and engaging
+                                    learning environment. My son started feeling confident and enjoying coding and I
+                                    highly recommend Kiran to a child.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img11.png" class="img-fluid" alt="">
@@ -1195,7 +1330,9 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kiran is extremely talented and child focused tutor. My child started python lessons with her about 2 months ago and he is feeling amazing and confident. She gets on the child's own level to make the concept easy to understand.</p>
+                                <p>Kiran is extremely talented and child focused tutor. My child started python lessons
+                                    with her about 2 months ago and he is feeling amazing and confident. She gets on the
+                                    child's own level to make the concept easy to understand.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img12.png" class="img-fluid" alt="">
@@ -1224,7 +1361,9 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>My daughter is currently taking coding classes at Koding Knights and she is thoroughly enjoying her learning experience. Kiran is very good at explaining the complex concepts in a way that's easy for the kids to comprehend.</p>
+                                <p>My daughter is currently taking coding classes at Koding Knights and she is
+                                    thoroughly enjoying her learning experience. Kiran is very good at explaining the
+                                    complex concepts in a way that's easy for the kids to comprehend.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img7.png" class="img-fluid" alt="">
@@ -1253,7 +1392,10 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kirandeep is an amazing and an enthusiastic tutor. She has genuine passion for teaching and delivers the concepts in the best possible way. I would personally recommend ‘Koding Knights’ for someone who is keen and wants to build confidence in coding.</p>
+                                <p>Kirandeep is an amazing and an enthusiastic tutor. She has genuine passion for
+                                    teaching and delivers the concepts in the best possible way. I would personally
+                                    recommend ‘Koding Knights’ for someone who is keen and wants to build confidence in
+                                    coding.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img8.png" class="img-fluid" alt="">
@@ -1282,7 +1424,8 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Koding Knights is the perfect place to start your child’s coding journey. Kiran is a great tutor, highly knowledgeable and motivating. Will highly recommend.</p>
+                                <p>Koding Knights is the perfect place to start your child’s coding journey. Kiran is a
+                                    great tutor, highly knowledgeable and motivating. Will highly recommend.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img9.png" class="img-fluid" alt="">
@@ -1311,7 +1454,9 @@
                             <div class="bg"></div>
                             <div class="blob"></div>
                             <div class="card-content text-start d-flex flex-column justify-content-between h-100">
-                                <p>Kirandeep is an excellent teacher/tutor. My son needed help with computer science GCSEs. After a few sessions with Kirandeep, he felt so much more confident about applying for the exam. Many thanks.</p>
+                                <p>Kirandeep is an excellent teacher/tutor. My son needed help with computer science
+                                    GCSEs. After a few sessions with Kirandeep, he felt so much more confident about
+                                    applying for the exam. Many thanks.</p>
                                 <div class="d-flex flex-row gap-3 align-items-center mt-3">
                                     <div class="customer-item flex-shrink-0">
                                         <img src="image/img10.png" class="img-fluid" alt="">
@@ -1359,7 +1504,8 @@
 
             <!-- Load More Reviews Button -->
             <div class="w-80 text-center mt-2" id="loadMoreContainer">
-                <button type="button" id="loadMoreBtn" class="btn btn-accent d-inline-flex flex-row gap-2 justify-content-center align-items-center px-4 py-2 rounded-pill">
+                <button type="button" id="loadMoreBtn"
+                    class="btn btn-accent d-inline-flex flex-row gap-2 justify-content-center align-items-center px-4 py-2 rounded-pill">
                     <i class="fa-solid fa-plus"></i>
                     <span>Load More Reviews</span>
                 </button>
@@ -1378,7 +1524,9 @@
                                 Get answers to common questions before starting your child's learning journey.
                             </p>
                             <div class="mt-2">
-                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20have%20a%20question%20about%20your%20classes." target="_blank" rel="noopener noreferrer" class="btn btn-accent d-inline-flex flex-row gap-2 align-items-center py-2 px-3 rounded-pill text-nowrap">
+                                <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20have%20a%20question%20about%20your%20classes."
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-accent d-inline-flex flex-row gap-2 align-items-center py-2 px-3 rounded-pill text-nowrap">
                                     <i class="fa-brands fa-whatsapp fs-5"></i>
                                     <span>Ask Kirandeep on WhatsApp</span>
                                 </a>
@@ -1390,29 +1538,33 @@
                             <div class="accordion d-flex flex-column gap-3" id="faqAccordion1">
                                 <div class="accordion-item">
                                     <h2 class="accordion-header">
-                                        <button class="accordion-button" type="button"
-                                            data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true"
-                                            aria-controls="faq1">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
                                             What age groups and school levels do you cater to?
                                         </button>
                                     </h2>
-                                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion1">
+                                    <div id="faq1" class="accordion-collapse collapse show"
+                                        data-bs-parent="#faqAccordion1">
                                         <div class="accordion-body">
-                                            We teach all school levels, starting from young learners at Prep and Primary school (ages 7+) with Scratch and basic computational thinking, up to secondary students studying GCSE and A-Level Computer Science.
+                                            We teach all school levels, starting from young learners at Prep and Primary
+                                            school (ages 7+) with Scratch and basic computational thinking, up to
+                                            secondary students studying GCSE and A-Level Computer Science.
                                         </div>
                                     </div>
                                 </div>
                                 <div class="accordion-item">
                                     <h2 class="accordion-header">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false"
+                                            aria-controls="faq2">
                                             Which computer programming languages do you teach?
                                         </button>
                                     </h2>
-                                    <div id="faq2" class="accordion-collapse collapse"
-                                        data-bs-parent="#faqAccordion1">
+                                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
                                         <div class="accordion-body">
-                                            We provide tuition in <strong>Python, C#, Scratch, C, and C++</strong>, as well as core Computer Science theory, pseudocode, database concepts, algorithms, and data structures.
+                                            We provide tuition in <strong>Python, C#, Scratch, C, and C++</strong>, as
+                                            well as core Computer Science theory, pseudocode, database concepts,
+                                            algorithms, and data structures.
                                         </div>
                                     </div>
                                 </div>
@@ -1426,7 +1578,10 @@
                                     </h2>
                                     <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
                                         <div class="accordion-body">
-                                            Yes! Kirandeep specializes in GCSE and A-Level Computer Science syllabus preparation (AQA, OCR, Edexcel). Many of our students have achieved Grade 9s thanks to personalized exam technique coaching and extensive past paper walkthroughs.
+                                            Yes! Kirandeep specializes in GCSE and A-Level Computer Science syllabus
+                                            preparation (AQA, OCR, Edexcel). Many of our students have achieved Grade 9s
+                                            thanks to personalized exam technique coaching and extensive past paper
+                                            walkthroughs.
                                         </div>
                                     </div>
                                 </div>
@@ -1440,7 +1595,9 @@
                                     </h2>
                                     <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
                                         <div class="accordion-body">
-                                            Complete beginners are very welcome! Kirandeep is exceptionally patient and adapts lessons to meet each child at their current level, ensuring they feel confident, supported, and engaged.
+                                            Complete beginners are very welcome! Kirandeep is exceptionally patient and
+                                            adapts lessons to meet each child at their current level, ensuring they feel
+                                            confident, supported, and engaged.
                                         </div>
                                     </div>
                                 </div>
@@ -1454,7 +1611,8 @@
                                     </h2>
                                     <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
                                         <div class="accordion-body">
-                                            Classes take place at <strong>54 Lyndhurst Gardens, Pinner HA5 3XG</strong>, open Monday through Friday from <strong>9:00 AM to 7:30 PM</strong>.
+                                            Classes take place at <strong>54 Lyndhurst Gardens, Pinner HA5 3XG</strong>,
+                                            open Monday through Friday from <strong>9:00 AM to 7:30 PM</strong>.
                                         </div>
                                     </div>
                                 </div>
@@ -1479,20 +1637,29 @@
                                     <span class="footer-brand-title">Koding Knights</span>
                                 </div>
                                 <p class="text-color-2 mb-0 footer-desc">
-                                    Tuition classes for computer languages at all levels — Python, C#, Scratch, C, C++ and computer science subjects for all school levels from prep to GCSE & A level.
+                                    Tuition classes for computer languages at all levels — Python, C#, Scratch, C, C++
+                                    and computer science subjects for all school levels from prep to GCSE & A level.
                                 </p>
                                 <div class="d-flex flex-column gap-2 text-color-2 small mt-2">
-                                    <div><i class="fa-solid fa-location-dot accent-color me-2"></i>54 Lyndhurst Gardens, Pinner HA5 3XG, United Kingdom</div>
+                                    <a href="https://maps.app.goo.gl/swAf93As7uyrQxB29" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="d-inline-flex flex-row gap-2 text-color-2 align-items-center rounded-pill text-nowrap">
+                                        <div><i class="fa-solid fa-location-dot accent-color me-2"></i>54 Lyndhurst
+                                            Gardens, Pinner HA5 3XG, United Kingdom</div>
+                                    </a>
                                     <div><i class="fa-solid fa-phone accent-color me-2"></i>+44 7466 484098</div>
-                                    <div><i class="fa-solid fa-clock accent-color me-2"></i>Mon – Fri: 9:00 AM – 7:30 PM<br>(Sat & Sun: Closed)</div>
+                                    <div><i class="fa-solid fa-clock accent-color me-2"></i>Mon – Fri: 9:00 AM – 7:30
+                                        PM<br>(Sat & Sun: Closed)</div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-12 col-lg-5">
-                            <div class="bg-accent shadow-accent rounded-4 enquiry-card" style="background: rgba(0,0,0,0.5); backdrop-filter: blur(12px); border: 1px solid var(--accent-color-5);">
+                            <div class="bg-accent shadow-accent rounded-4 enquiry-card"
+                                style="background: rgba(0,0,0,0.5); backdrop-filter: blur(12px); border: 1px solid var(--accent-color-5);">
                                 <h4 class="text-white mb-1" style="font-size: 1.3rem;">Enquire for Coding Classes</h4>
-                                <p class="accent-color-4 small mb-3">Leave your details and Kirandeep will get back to you promptly.</p>
-                                
+                                <p class="accent-color-4 small mb-3">Leave your details and Kirandeep will get back to
+                                    you promptly.</p>
+
                                 <form class="d-flex flex-column gap-2 needs-validation form" novalidate>
                                     <input type="text" name="action" value="appointment" hidden>
                                     <div>
@@ -1508,7 +1675,8 @@
                                             placeholder="Phone Number / WhatsApp" required>
                                     </div>
                                     <div>
-                                        <select name="subject" id="subject" class="form-control form-select enquiry-input" required>
+                                        <select name="subject" id="subject"
+                                            class="form-control form-select enquiry-input" required>
                                             <option value="" selected>Select Class / Subject</option>
                                             <option value="python">Python Programming</option>
                                             <option value="gcse">GCSE Computer Science</option>
@@ -1518,11 +1686,12 @@
                                         </select>
                                     </div>
                                     <div>
-                                        <textarea class="form-control enquiry-input" id="message" name="message" rows="3"
-                                            placeholder="Child's school level & questions"></textarea>
+                                        <textarea class="form-control enquiry-input" id="message" name="message"
+                                            rows="3" placeholder="Child's school level & questions"></textarea>
                                     </div>
                                     <div class="pt-2">
-                                        <button type="submit" class="btn btn-accent w-100 py-2 rounded-pill fw-semibold">
+                                        <button type="submit"
+                                            class="btn btn-accent w-100 py-2 rounded-pill fw-semibold">
                                             <span>Submit Enquiry</span>
                                         </button>
                                     </div>
@@ -1530,7 +1699,8 @@
                             </div>
                         </div>
                     </div>
-                    <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center pt-3 border-top border-accent-4">
+                    <div
+                        class="d-flex flex-wrap gap-2 justify-content-between align-items-center pt-3 border-top border-accent-4">
                         <small class="accent-color-4">Koding Knights • Pinner, United Kingdom</small>
                         <span class="accent-color-4 small font-2">
                             © 2026. All Rights Reserved
@@ -1542,8 +1712,8 @@
     </footer>
 
     <!-- Floating WhatsApp Action Button -->
-    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes." target="_blank" rel="noopener noreferrer"
-        class="whatsapp-fixed-btn" title="Chat on WhatsApp">
+    <a href="https://wa.me/447466484098?text=Hello%20Koding%20Knights,%20I%20would%20like%20to%20enquire%20about%20coding%20classes."
+        target="_blank" rel="noopener noreferrer" class="whatsapp-fixed-btn" title="Chat on WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
@@ -1561,9 +1731,9 @@
 
     <!-- Scripts & Smooth Scroll Handling -->
     <script>
-        $(function() {
+        $(function () {
             // Smooth scrolling for navigation links
-            $('a[href^="#"]').on('click', function(e) {
+            $('a[href^="#"]').on('click', function (e) {
                 var targetId = $(this).attr('href');
                 if (targetId && targetId !== '#' && $(targetId).length) {
                     e.preventDefault();
@@ -1580,7 +1750,7 @@
             });
 
             // Load more reviews handler
-            $('#loadMoreBtn').on('click', function(e) {
+            $('#loadMoreBtn').on('click', function (e) {
                 e.preventDefault();
                 var hiddenReviews = $('.review-item-extra.d-none');
                 hiddenReviews.slice(0, 4).removeClass('d-none').addClass('animated fadeIn');
