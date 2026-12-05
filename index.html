@@ -606,6 +606,70 @@
             color: #ffffff;
         }
 
+        /* Footer contact list */
+        .footer-contact-item {
+            display: inline-flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            max-width: 100%;
+            text-align: left;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+
+        .footer-contact-item i {
+            flex-shrink: 0;
+            width: 1rem;
+            margin-top: 0.2rem;
+            text-align: center;
+        }
+
+        .footer-location-link {
+            color: var(--text-color-2);
+            text-decoration: underline !important;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+        }
+
+        .footer-location-link:hover {
+            color: var(--accent-color);
+        }
+
+        /* Footer enquiry form: inputs always full width */
+        footer .enquiry-form {
+            align-items: stretch !important;
+            text-align: left !important;
+            margin-bottom: 0 !important;
+            width: 100%;
+        }
+
+        footer .enquiry-form>div {
+            width: 100%;
+        }
+
+        footer .enquiry-card {
+            width: 100%;
+        }
+
+        @media (max-width: 993px) {
+            footer .footer-brand-container {
+                justify-content: center;
+            }
+
+            footer .footer-desc {
+                margin-inline: auto;
+            }
+
+            footer .footer-contact {
+                align-items: center !important;
+                width: 100%;
+            }
+
+            footer .enquiry-card {
+                text-align: center;
+            }
+        }
+
         /* Floating WhatsApp Button */
         .whatsapp-fixed-btn {
             position: fixed;
@@ -1640,16 +1704,20 @@
                                     Tuition classes for computer languages at all levels — Python, C#, Scratch, C, C++
                                     and computer science subjects for all school levels from prep to GCSE & A level.
                                 </p>
-                                <div class="d-flex flex-column gap-2 text-color-2 small mt-2">
+                                <div class="d-flex flex-column gap-2 text-color-2 small mt-2 footer-contact ">
                                     <a href="https://maps.app.goo.gl/swAf93As7uyrQxB29" target="_blank"
-                                        rel="noopener noreferrer"
-                                        class="d-inline-flex flex-row gap-2 text-color-2 align-items-center rounded-pill text-nowrap">
-                                        <div><i class="fa-solid fa-location-dot accent-color me-2"></i>54 Lyndhurst
-                                            Gardens, Pinner HA5 3XG, United Kingdom</div>
+                                        rel="noopener noreferrer" class="footer-contact-item  text-center text-color-2 ">
+                                        <i class="fa-solid fa-location-dot accent-color"></i>
+                                        <span>54 Lyndhurst Gardens, Pinner HA5 3XG, United Kingdom</span>
                                     </a>
-                                    <div><i class="fa-solid fa-phone accent-color me-2"></i>+44 7466 484098</div>
-                                    <div><i class="fa-solid fa-clock accent-color me-2"></i>Mon – Fri: 9:00 AM – 7:30
-                                        PM<br>(Sat & Sun: Closed)</div>
+                                    <div class="footer-contact-item">
+                                        <i class="fa-solid fa-phone accent-color"></i>
+                                        <span>+44 7466 484098</span>
+                                    </div>
+                                    <div class="footer-contact-item text-center">
+                                        <i class="fa-solid fa-clock accent-color"></i>
+                                        <span>Mon – Fri: 9:00 AM – 7:30 PM<br>(Sat & Sun: Closed)</span>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1660,7 +1728,7 @@
                                 <p class="accent-color-4 small mb-3">Leave your details and Kirandeep will get back to
                                     you promptly.</p>
 
-                                <form class="d-flex flex-column gap-2 needs-validation form" novalidate>
+                                <form class="d-flex flex-column gap-2 needs-validation form enquiry-form" novalidate>
                                     <input type="text" name="action" value="appointment" hidden>
                                     <div>
                                         <input type="text" class="form-control enquiry-input" name="name" id="name"
